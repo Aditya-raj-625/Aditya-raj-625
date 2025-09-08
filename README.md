@@ -63,7 +63,7 @@ These are the tools and technologies I'm most comfortable with. I'm always eager
 I'm always open to connecting with fellow students, developers, and professionals. Feel free to reach out!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aditya-raj-5692a734a/">
+  <a href="https://www.linkedin.com/in/aditya-raj777/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   &nbsp;
